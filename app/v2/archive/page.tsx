@@ -82,7 +82,7 @@ const ArchivePage = () => {
                 )}
                 {archive.detail && (
                   <Link
-                    href={`/archive/${archive.id}`}
+                    href={`/v2/archive/${archive.id}`}
                     aria-label="View details"
                     className="hover:text-primary transition-colors duration-200"
                   >

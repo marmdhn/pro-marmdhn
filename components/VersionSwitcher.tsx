@@ -8,8 +8,8 @@ import { useHasMounted } from "@/lib/useHasMounted";
 
 // Newest first.
 const SITES = [
-  { label: "v3", href: "/v3" },
-  { label: "v2", href: "/" },
+  { label: "v3", href: "/" },
+  { label: "v2", href: "/v2" },
   { label: "v1", href: "/v1" },
 ];
 
@@ -19,9 +19,9 @@ const SLOTS = [
   { x: -108, y: -30 },
 ];
 
-// Everything outside /v1 and /v3 belongs to v2, which lives at the root.
+// Everything outside /v1 and /v2 belongs to v3, which lives at the root.
 const versionOf = (pathname: string) =>
-  /^\/(v1|v3)(\/|$)/.exec(pathname)?.[1] ?? "v2";
+  /^\/(v1|v2)(\/|$)/.exec(pathname)?.[1] ?? "v3";
 
 // All balls are positioned from this point inside the 200px square.
 const CENTER = 52; // distance from the right and bottom edges

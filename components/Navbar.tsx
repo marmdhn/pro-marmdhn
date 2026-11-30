@@ -22,7 +22,7 @@ const Navbar = () => {
   const router = useRouter();
   const lenis = useLenis();
   const pendingTarget = useRef<string | null>(null);
-  const isHome = pathname === "/";
+  const isHome = pathname === "/v2";
   const [activeSection, setActiveSection] = useState<string | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -62,7 +62,7 @@ const Navbar = () => {
       scrollToSection(lenis, to);
     } else {
       pendingTarget.current = to;
-      router.push("/");
+      router.push("/v2");
     }
   };
 
@@ -79,7 +79,7 @@ const Navbar = () => {
           </button>
         ) : (
           <Link
-            href="/"
+            href="/v2"
             aria-label="Marmdhn"
             className="text-ink hover:text-primary transition-colors duration-200"
           >
@@ -103,7 +103,7 @@ const Navbar = () => {
           ))}
           <ThemeToggle />
           <Link
-            href="/cv"
+            href="/v2/cv"
             className="hidden sm:inline-block leading-none pt-[13px] pb-[9px] px-4 text-sm border border-line rounded-full hover:border-primary hover:text-primary transition-colors duration-200"
           >
             Resume
@@ -142,7 +142,7 @@ const Navbar = () => {
               </button>
             ))}
             <Link
-              href="/cv"
+              href="/v2/cv"
               onClick={() => setMenuOpen(false)}
               className="text-left text-base text-ink-muted hover:text-primary transition-colors duration-200"
             >

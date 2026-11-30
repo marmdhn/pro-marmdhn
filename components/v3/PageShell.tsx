@@ -40,7 +40,7 @@ const PageShell = ({ word, action, children }: PageShellProps) => {
 
         <header className="sticky top-0 z-30 flex h-20 items-center justify-between bg-surface/80 px-6 backdrop-blur-sm md:px-10">
           <Link
-            href="/v3"
+            href="/"
             aria-label="Back to home"
             className="hover:text-primary transition-colors duration-200"
           >
@@ -48,7 +48,7 @@ const PageShell = ({ word, action, children }: PageShellProps) => {
           </Link>
           <div className="flex items-center gap-4 md:gap-6">
             <Link
-              href="/v3"
+              href="/"
               className="text-sm text-ink-faint hover:text-primary transition-colors duration-200"
             >
               Home

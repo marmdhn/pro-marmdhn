@@ -254,7 +254,7 @@ const workSlides: Slide[] = projects.map((project, projectIndex) => {
             </div>
             {projectIndex === projects.length - 1 && (
               <Link
-                href="/v3/archive"
+                href="/archive"
                 className="mt-6 md:mt-8 inline-block text-base xl:text-lg text-ink-faint hover:text-primary transition-colors duration-200"
               >
                 View more projects &#8594;

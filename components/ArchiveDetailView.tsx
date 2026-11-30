@@ -12,14 +12,14 @@ interface ArchiveDetailViewProps {
   detailData: IArchive;
   coverSize: Dimensions | null;
   photoSizes: Record<string, Dimensions | null>;
-  backHref?: string;
+  backHref: string;
 }
 
 const ArchiveDetailView = ({
   detailData,
   coverSize,
   photoSizes,
-  backHref = "/archive",
+  backHref,
 }: ArchiveDetailViewProps) => {
   return (
     <section className="max-w-4xl mx-auto px-6 md:px-10 pt-32 md:pt-40 pb-24">

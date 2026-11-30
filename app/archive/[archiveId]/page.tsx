@@ -23,7 +23,7 @@ export async function generateMetadata({
   };
 }
 
-export default async function V3ArchiveDetailPage({
+export default async function ArchiveDetailPage({
   params,
 }: {
   params: Promise<{ archiveId: string }>;
@@ -49,7 +49,7 @@ export default async function V3ArchiveDetailPage({
         detailData={detailData}
         coverSize={coverSize}
         photoSizes={photoSizes}
-        backHref="/v3/archive"
+        backHref="/archive"
       />
     </PageShell>
   );

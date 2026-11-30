@@ -35,7 +35,7 @@ export default async function DetailArchivePage({
       <section className="max-w-5xl mx-auto px-6 md:px-10 pt-32 md:pt-40 pb-24">
         <p className="text-2xl font-bold">Project not found.</p>
         <Link
-          href="/archive"
+          href="/v2/archive"
           className="mt-6 inline-block text-sm text-ink-faint hover:text-primary transition-colors duration-200"
         >
           &#8592; Back to archive
@@ -60,6 +60,7 @@ export default async function DetailArchivePage({
       detailData={detailData}
       coverSize={coverSize}
       photoSizes={photoSizes}
+      backHref="/v2/archive"
     />
   );
 }

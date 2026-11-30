@@ -32,7 +32,7 @@ const years = [...new Set(Archives.map((archive) => archive.year))].sort(
 const iconLink =
   "flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink-faint hover:border-primary hover:text-primary transition-colors duration-200";
 
-export default function V3ArchivePage() {
+export default function ArchivePage() {
   return (
     <PageShell word="Archive">
       <section className="mx-auto max-w-5xl px-6 pt-10 pb-24 md:px-10 lg:pt-16">
@@ -119,7 +119,7 @@ export default function V3ArchivePage() {
                           })}
                           {archive.detail && (
                             <Link
-                              href={`/v3/archive/${archive.id}`}
+                              href={`/archive/${archive.id}`}
                               aria-label={`View ${archive.title} details`}
                               className={iconLink}
                             >

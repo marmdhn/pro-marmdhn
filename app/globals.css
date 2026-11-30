@@ -50,7 +50,7 @@
   --background: #1b1c21;
   --foreground: #ededed;
 
-  /* Tokens for the new (main) design only — v1 uses --background/--foreground above */
+  /* Tokens for the v2 and v3 designs — v1 uses --background/--foreground above */
   --surface: 255 255 255;
   --surface-muted: 245 245 245;
   --ink: 23 23 23;
@@ -77,7 +77,7 @@
   }
 }
 
-/* Lenis (mounted only within the (main) route group) */
+/* Lenis (mounted only under /v2) */
 html.lenis,
 html.lenis body {
   height: auto;

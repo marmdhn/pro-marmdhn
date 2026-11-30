@@ -97,7 +97,7 @@ const Deck = () => {
           </button>
           <div className="flex items-center gap-4 md:gap-6">
             <ThemeToggle />
-            <PillButton href="/v3/cv" icon={<FaArrowRight size={13} />}>
+            <PillButton href="/cv" icon={<FaArrowRight size={13} />}>
               View Resume
             </PillButton>
           </div>

@@ -108,7 +108,7 @@ const Portfolio = () => {
       </div>
       <Reveal delay={0.2} className="mt-12">
         <Link
-          href="/archive"
+          href="/v2/archive"
           className="text-sm text-ink-faint hover:text-primary transition-colors duration-200"
         >
           View more projects &#8594;

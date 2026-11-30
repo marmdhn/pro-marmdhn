@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: "Download or preview my CV.",
 };
 
-export default function V3CvPage() {
+export default function CvPage() {
   return (
     <PageShell word="Resume">
       <section className="mx-auto grid max-w-6xl gap-10 px-6 pt-10 pb-24 md:px-10 lg:grid-cols-[1fr_1.6fr] lg:items-start lg:pt-16">
