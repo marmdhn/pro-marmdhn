@@ -12,12 +12,14 @@ interface ArchiveDetailViewProps {
   detailData: IArchive;
   coverSize: Dimensions | null;
   photoSizes: Record<string, Dimensions | null>;
+  backHref?: string;
 }
 
 const ArchiveDetailView = ({
   detailData,
   coverSize,
   photoSizes,
+  backHref = "/archive",
 }: ArchiveDetailViewProps) => {
   return (
     <section className="max-w-4xl mx-auto px-6 md:px-10 pt-32 md:pt-40 pb-24">
@@ -78,7 +80,7 @@ const ArchiveDetailView = ({
 
       <Reveal delay={0.3}>
         <Link
-          href="/archive"
+          href={backHref}
           className="mt-16 inline-block text-sm text-ink-faint hover:text-primary transition-colors duration-200"
         >
           &#8592; Back to archive

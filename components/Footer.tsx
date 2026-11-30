@@ -17,7 +17,7 @@ const SOCIAL_LINKS = [
 
 const Footer = () => {
   return (
-    <footer className="max-w-5xl mx-auto px-6 md:px-10 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-ink-faint">
+    <footer className="max-w-5xl mx-auto px-6 md:px-10 pt-10 pb-28 xl:pb-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-ink-faint">
       <div className="flex flex-col sm:flex-row items-center gap-1 sm:gap-4">
         <span>&copy; {new Date().getFullYear()} Muhammad Akbar Ramadhan.</span>
         <Link

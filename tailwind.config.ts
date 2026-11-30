@@ -20,6 +20,11 @@ const config: Partial<Config> = {
   theme: {
     extend: {
       keyframes: {
+        // Sweeps across, then rests for the remainder of the cycle.
+        sheen: {
+          "0%": { transform: "translateX(-100%) skewX(-20deg)" },
+          "35%, 100%": { transform: "translateX(400%) skewX(-20deg)" },
+        },
         "slide-left-right": {
           "0%": { transform: "translateX(0)" },
           "50%": { transform: "translateX(60vw) translateY(150px)" },
@@ -34,6 +39,7 @@ const config: Partial<Config> = {
         },
       },
       animation: {
+        sheen: "sheen 3.5s ease-in-out infinite",
         "slide-left-right": "slide-left-right 20s ease-in-out infinite",
         shine: "shine 20s ease-in-out infinite",
       },
