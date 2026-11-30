@@ -13,7 +13,7 @@ export const Experiences: IExperience[] = [
     current: true,
     corporate: "PT Bank Mandiri (Persero) Tbk.",
     description:
-      "As a Full Stack Developer at Bank Mandiri, I build internal tools and data-driven dashboards using Spring Boot. I also work with the ELK stack (Elasticsearch, Logstash, Kibana) for log data processing and visualization, collaborating with cross-functional teams to support data analytics and system monitoring initiatives.",
+      "As a Full Stack Developer at Bank Mandiri, I build internal web applications and data-driven dashboards with AI integration, using Java and Spring Boot across the full stack. I connect applications to AI services and present AI-generated analysis to end users, supported by unit tests to ensure reliability. I also use Elasticsearch and Kibana to explore operational data and improve dashboard loading performance, and collaborate with the team through Git and Bitbucket, including code reviews via pull requests.",
   },
   {
     year: 2026,
@@ -29,15 +29,15 @@ export const Experiences: IExperience[] = [
     current: false,
     corporate: "Telkom Foundation",
     description:
-      "I was responsible for developing and maintaining mobile applications for Telkom Schools using Flutter, creating development standards and starter templates to streamline projects. I collaborated with UI/UX, backend, and DevOps teams to ensure design consistency, optimize performance, and align app functionality with business needs.",
+      "As a Mobile Developer at Telkom Foundation, I developed and maintained mobile applications for Telkom Schools using Flutter, and established development standards and starter templates to streamline projects. I collaborated with cross-functional teams to keep design and app functionality consistent, and optimized performance to improve load times and UI/UX responsiveness.",
   },
   {
     year: 2024,
-    title: "Front End Developer",
+    title: "Front-End Developer",
     current: false,
     corporate: "Telkom Foundation",
     description:
-      "I was responsible for developing responsive user interfaces for Telkom Schools' web applications, optimizing performance, and ensuring a seamless user experience. I collaborated with UI/UX, backend, and DevOps teams to maintain smooth operations and aligned the application flow with business requirements.",
+      "As a Front-End Developer at Telkom Foundation, I designed and implemented responsive user interfaces for Telkom Schools' web applications, collaborating with designers and back-end developers on project requirements. I also conducted testing and debugging to improve usability, stability, and performance in an Agile environment.",
   },
   {
     year: 2023,
@@ -45,6 +45,6 @@ export const Experiences: IExperience[] = [
     current: false,
     corporate: "PT. Akhdani Reka Solusi",
     description:
-      "I was responsible for designing, developing, and maintaining software in line with the business needs or project requirements. My role also involved collaborating closely with a cross-functional team of developers, designers, and project managers to ensure that projects were completed on schedule and met their objectives.",
+      "As a Software Engineer at PT. Akhdani Reka Solusi, I developed and maintained software aligned with client goals, conducting code reviews to improve performance. I applied industry best practices to ensure scalability and efficiency, and identified and resolved technical issues.",
   },
 ];
