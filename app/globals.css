@@ -6,6 +6,7 @@
   font-family: "SF Mono";
   src: url("../public/fonts/SFMonoRegular.otf") format("opentype");
   font-weight: normal;
+  font-display: swap;
   font-style: normal;
 }
 
@@ -13,6 +14,7 @@
   font-family: "Calibre";
   src: url("../public/fonts/CalibreRegular.otf") format("opentype");
   font-weight: normal;
+  font-display: swap;
   font-style: normal;
 }
 
@@ -20,6 +22,7 @@
   font-family: "Adelia";
   src: url("../public/fonts/adelia.otf") format("truetype");
   font-weight: normal;
+  font-display: swap;
   font-style: normal;
 }
 
@@ -189,4 +192,25 @@ body {
 
 .rotate-y-180 {
   transform: rotateY(180deg);
+}
+
+/* v3 opening animation. It moves with `translate`, which leaves `transform`
+   free for each element's own layout and parallax. */
+.enter {
+  animation: enter 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+@keyframes enter {
+  from {
+    /* Not quite 0: fully transparent text does not count as painted, which
+       would delay the Largest Contentful Paint. */
+    opacity: 0.01;
+    translate: var(--enter-x, 0) var(--enter-y, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter {
+    animation-delay: 0s !important;
+  }
 }

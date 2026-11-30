@@ -1,9 +1,16 @@
-// Props for an element that appears once, when the page first opens.
+import { CSSProperties } from "react";
+
+/**
+ * Style for an element that appears once, when the page first opens. Pair it
+ * with the "enter" class from globals.css. This is plain CSS on purpose: the
+ * server-rendered text can show right away, without waiting for JavaScript.
+ */
 export const entrance = (
   delay: number,
   from: { x?: number; y?: number } = { y: 28 },
-) => ({
-  initial: { opacity: 0, ...from },
-  animate: { opacity: 1, x: 0, y: 0 },
-  transition: { duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] as const },
-});
+) =>
+  ({
+    animationDelay: `${delay}s`,
+    "--enter-x": `${from.x ?? 0}px`,
+    "--enter-y": `${from.y ?? 0}px`,
+  }) as CSSProperties;

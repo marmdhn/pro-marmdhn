@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { motion, MotionValue } from "framer-motion";
+import { MotionValue } from "framer-motion";
 import { Experiences } from "@/data/experiences";
 import { MobileWorks, Works } from "@/data/works";
 import { skills } from "@/data/skills";
@@ -26,38 +26,38 @@ const depthOf = (still: boolean, depth: number) => (still ? 0 : depth);
 const HeroSlide: Slide = ({ position, step, still }) => (
   <div>
     <Layer position={position} step={step} depth={depthOf(still, 180)}>
-      <motion.p
-        {...entrance(0.25)}
-        className="font-adelia italic text-xl md:text-3xl text-primary mb-4"
+      <p
+        style={entrance(0.25)}
+        className="enter font-adelia italic text-xl md:text-3xl text-primary mb-4"
       >
         Full Stack Developer
-      </motion.p>
+      </p>
     </Layer>
     <Layer position={position} step={step} depth={depthOf(still, 220)}>
       <h1 className="text-5xl md:text-7xl xl:text-8xl font-bold leading-[1.05]">
         {["Muhammad", "Akbar"].map((word, index) => (
-          <motion.span
+          <span
             key={word}
-            {...entrance(0.4 + index * 0.12, { y: 60 })}
-            className="mr-[0.25em] inline-block"
+            style={entrance(0.4 + index * 0.12, { y: 60 })}
+            className="enter mr-[0.25em] inline-block"
           >
             {word}
-          </motion.span>
+          </span>
         ))}
         <br />
-        <motion.span {...entrance(0.64, { y: 60 })} className="inline-block">
+        <span style={entrance(0.64, { y: 60 })} className="enter inline-block">
           Ramadhan
-        </motion.span>
+        </span>
       </h1>
     </Layer>
     <Layer position={position} step={step} depth={depthOf(still, 270)}>
-      <motion.p
-        {...entrance(0.9)}
-        className="mt-8 max-w-xl text-lg text-ink-muted border-l-2 border-primary pl-4"
+      <p
+        style={entrance(0.9)}
+        className="enter mt-8 max-w-xl text-lg text-ink-muted border-l-2 border-primary pl-4"
       >
         I build reliable backend services and APIs for large-scale
         applications, and full-stack products when a project needs one.
-      </motion.p>
+      </p>
     </Layer>
   </div>
 );

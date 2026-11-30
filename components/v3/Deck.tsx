@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import { FaArrowRight } from "react-icons/fa6";
 import {
-  motion,
   MotionConfig,
   useMotionValue,
   useMotionValueEvent,
@@ -83,9 +82,9 @@ const Deck = () => {
   return (
     <MotionConfig reducedMotion="user">
       <div className="relative h-dvh overflow-hidden bg-surface text-ink font-calibre">
-        <motion.header
-          {...entrance(0.1, { y: -24 })}
-          className="absolute inset-x-0 top-0 z-30 flex h-20 items-center justify-between px-6 md:px-10"
+        <header
+          style={entrance(0.1, { y: -24 })}
+          className="enter absolute inset-x-0 top-0 z-30 flex h-20 items-center justify-between px-6 md:px-10"
         >
           <button
             type="button"
@@ -101,7 +100,7 @@ const Deck = () => {
               View Resume
             </PillButton>
           </div>
-        </motion.header>
+        </header>
 
         <SideMenu sections={sections} active={active} onSelect={goTo} />
 

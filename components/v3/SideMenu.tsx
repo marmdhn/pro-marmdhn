@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useMotionValue } from "framer-motion";
+import { useMotionValue } from "framer-motion";
 import DockItem from "@/components/v3/DockItem";
 import { entrance } from "@/components/v3/entrance";
 
@@ -21,17 +21,15 @@ const SideMenu = ({ sections, active, onSelect }: SideMenuProps) => {
   const pointerY = useMotionValue(Infinity);
 
   return (
-    <motion.nav
-      {...entrance(1.05, { x: 40 })}
-      // Centering goes through motion, which owns this element's transform.
-      style={{ translateY: "-50%" }}
+    <nav
+      style={entrance(1.05, { x: 40 })}
       aria-label="Sections"
       // Mouse only: a touch has no hover, so nothing should stay enlarged.
       onPointerMove={(event) => {
         if (event.pointerType === "mouse") pointerY.set(event.clientY);
       }}
       onPointerLeave={() => pointerY.set(Infinity)}
-      className="absolute right-3 md:right-8 top-1/2 z-30 flex flex-col items-end gap-5 py-4 lg:pl-6"
+      className="enter absolute right-3 md:right-8 top-1/2 -translate-y-1/2 z-30 flex flex-col items-end gap-5 py-4 lg:pl-6"
     >
       {sections.map((section) => {
         const current =
@@ -88,7 +86,7 @@ const SideMenu = ({ sections, active, onSelect }: SideMenuProps) => {
           </div>
         );
       })}
-    </motion.nav>
+    </nav>
   );
 };
 

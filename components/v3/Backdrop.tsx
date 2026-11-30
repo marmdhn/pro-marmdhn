@@ -49,12 +49,12 @@ const Backdrop = ({
       style={{ x, opacity }}
       className="pointer-events-none absolute inset-0 flex items-end justify-center pb-[4vh] select-none"
     >
-      <motion.span
-        {...entrance(0.3, { x: 240 })}
-        className="whitespace-nowrap text-[24vw] font-bold leading-none text-ink-ghost/30"
+      <span
+        style={entrance(0.3, { x: 240 })}
+        className="enter whitespace-nowrap text-[24vw] font-bold leading-none text-ink-ghost/30"
       >
         {word}
-      </motion.span>
+      </span>
     </motion.div>
   );
 };
